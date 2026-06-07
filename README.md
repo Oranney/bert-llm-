@@ -79,7 +79,7 @@
 └── 中文新闻标题多分类系统_4分钟汇报.pptx
 ```
 
-说明：`pretrain_models/`、`outputs/checkpoints/`、`outputs/sft_adapter/` 等目录包含本地模型权重或训练产物，文件较大，已通过 `.gitignore` 排除，没有上传到 GitHub。
+说明：`outputs/sft_adapter/` 是 LoRA SFT 训练得到的适配器，体积较小，已保留在仓库中。`pretrain_models/` 和 `outputs/checkpoints/` 包含本地预训练模型和 BERT checkpoint，单文件较大，已通过 `.gitignore` 排除，没有直接上传到 GitHub。
 
 ## 环境准备
 
@@ -107,6 +107,8 @@ pretrain_models/
 ├── bert-base-chinese/
 └── Qwen2-0.5B-Instruct/
 ```
+
+BERT fine-tuning 产生的 checkpoint 默认保存在 `outputs/checkpoints/`，其中 `.pt` 文件约 390 MB，超过 GitHub 普通仓库单文件限制，建议通过 GitHub Release、Git LFS、Hugging Face Hub 或网盘单独保存。
 
 ## 数据处理与探索分析
 

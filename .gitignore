@@ -16,13 +16,16 @@ Thumbs.db
 # Large local model assets and generated checkpoints
 pretrain_models/
 outputs/checkpoints/
-outputs/sft_adapter/
 *.pt
 *.pth
 *.bin
 *.safetensors
 *.h5
 *.msgpack
+
+# LoRA adapter is small enough to keep in the repository.
+!outputs/sft_adapter/
+!outputs/sft_adapter/**
 
 # Runtime logs that are safe to regenerate
 *.log
