@@ -282,6 +282,5 @@ bert_text_classification/
 │
 ├── ARCHITECTURE.md               # 本文件
 ├── USAGE_GUIDE.md
-├── RESUME_GUIDE.md
 └── requirements.txt
 ```
