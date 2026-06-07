@@ -1,0 +1,28 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large local model assets and generated checkpoints
+pretrain_models/
+outputs/checkpoints/
+outputs/sft_adapter/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.msgpack
+
+# Runtime logs that are safe to regenerate
+*.log
